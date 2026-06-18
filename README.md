@@ -36,3 +36,4 @@ This project establishes an end-to-end distributed data architecture designed to
 ## 📂 Repository Structure
 
 * **bDA.ipynb**: Spark interactive notebook detailing ingestion, vector pipelines, and ML workflows.
+* **Proposal.doc**: Document detailing the underlying architectural metrics and project logic.
